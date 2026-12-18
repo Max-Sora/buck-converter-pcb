@@ -36,7 +36,7 @@ The nominal sweep used 10.8, 12 and 13.2 V at 0.1, 0.5 and 1 A. The 27 °C model
 
 At 13.2 V input and 1 A load, a low reference, divider tolerance and estimated copper resistance plus an assumed 5 mΩ left a 3.41 mV shortfall. A separate automated test replay used 180 samples from the nine nominal A windows.
 
-The [180-sample export](data/export.csv) feeds the [offline test pipeline](https://soramax.xyz/hardware/autotest/).
+The [180-sample export](data/export.csv) feeds the [offline test pipeline](https://github.com/Max-Sora/hardware-test-automation).
 
 [![Switch voltage, inductor current and output ripple on a common time axis for 15 and 30 µH.](docs/images/ripple.svg)](docs/images/ripple.svg)
 
